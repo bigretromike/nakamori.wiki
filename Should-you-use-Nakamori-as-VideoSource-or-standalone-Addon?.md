@@ -13,9 +13,9 @@
 - tag filtering (hide unneeded tags)
 - trakt support
 ### cons:
-- skin support is limited
-- build-in cast support is limited
-- it's a bit slower than Kodi Library but that can be minimized with cache function
+- 3rd party skin support is limited
+- build-in cast support is limited (you cannot search by appearance)
+- it's a bit slower than native Kodi Library (It can be minimized with cache function)
 
 ## VideoSource:
 ### pros:
