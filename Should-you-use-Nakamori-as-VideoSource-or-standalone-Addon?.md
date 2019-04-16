@@ -6,17 +6,21 @@
 - always uptodate info
 - multifile support
 - unrecognized files support
-- very customizable
+- very customizable (color base of airing status, title selection, 
 - dynamic picture for series
+- control over spoilers (tags, thumbnails, plot)
+- tag filtering (hide unneeded tags)
+- trakt support
 ### cons:
 - skin support is limited
 - build-in cast support is limited
+- it's a bit slower than Kodi Library but that can be minimized with cache function
 
 ## VideoSource:
 ### pros:
 - best skin support
 - build-in cast full support (searching by appearance)
-- super fast
+- super fast (all data is stored in Kodi database after scanning library)
 ### cons:
 - very long initial setup (scanning big collections)
 - series info not being able to update after adding to library (have to re-add series)
