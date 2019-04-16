@@ -7,13 +7,13 @@
 - always update info
 - multi-file support
 - unrecognized files support
-- very customizable (color base of airing status, title selection, 
-- dynamic picture for series
-- control over spoilers (tags, thumbnails, plot)
+- very customizable (color titles base of airing status, preferred type and language for titles, swap seiyuu images with character images, )
+- dynamic picture for every series
+- control over spoilers (tags, thumbnails, plot, rating)
 - tag filtering (hide unneeded tags)
-- trakt support
+- trakt support out-of-box
 ### cons:
-- 3rd party skin support is limited
+- some 3rd party skin have limited support (those that are focused around Video Library)
 - build-in cast support is limited (you cannot search by appearance)
 - it's a bit slower than native Kodi Library (It can be minimized with cache function)
 
