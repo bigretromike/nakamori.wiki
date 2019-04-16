@@ -1,10 +1,11 @@
 # Benefits
 ## Addon:
 ### pros:
+- Shoko Experience&trade; (For all those extensively using advanced features of Shoko)
 - filters support
 - groups support
-- always uptodate info
-- multifile support
+- always update info
+- multi-file support
 - unrecognized files support
 - very customizable (color base of airing status, title selection, 
 - dynamic picture for series
@@ -18,13 +19,13 @@
 
 ## VideoSource:
 ### pros:
-- 'deep' skin integration (Kodi Experience&trade; - all build-in function and most addons will work out-of-box with your Library)
+- Kodi Experience&trade; (all Kodi function and most 3rd party addons will work out-of-box with your Library)
 - build-in cast full support (searching by appearance)
 - super fast (all data is stored in Kodi database after scanning library)
 ### cons:
 - very long initial setup (scanning big collections)
-- series info not being able to update after adding to library (have to re-add series)
-- no multifile support (you add first files that is linked to episode)
+- series info wont update after being added to library (have to re-add series)
+- no multi-file support (you add first files that is linked to episode)
 - no unrecognized files support
 - no filter support
 - no group support
