@@ -18,7 +18,7 @@
 
 ## VideoSource:
 ### pros:
-- best skin support
+- 'deep' skin integration (Kodi Experience&trade; - all build-in function and most addons will work out-of-box with your Library)
 - build-in cast full support (searching by appearance)
 - super fast (all data is stored in Kodi database after scanning library)
 ### cons:
