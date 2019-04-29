@@ -31,3 +31,4 @@
 - no group support
 - static picture for series (re-add series or manually add new picture)
 - need to scan Library each time you add new series
+- until v19 you need to clean library manually when removing plugin source (https://github.com/xbmc/xbmc/pull/15981)
